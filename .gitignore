@@ -72,3 +72,7 @@ mcpb/src/
 
 frontend/node_modules/
 junk/
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
